@@ -1,0 +1,1100 @@
+{
+  "tanggal_scrape": "2026-03-17T05:57:57.807178",
+  "sumber": "https://shortq.xyz/prediksibola",
+  "jadwal": [
+    {
+      "liga": "UEFA CHAMPIONS LEAGUE",
+      "waktu": "18/03 00:45 WIB",
+      "pertandingan": "Sporting Lisbon vs Bodo Glimt",
+      "nilai": "0 : 1"
+    },
+    {
+      "liga": "UEFA CHAMPIONS LEAGUE",
+      "waktu": "18/03 03:00 WIB",
+      "pertandingan": "Arsenal vs Bayer Leverkusen",
+      "nilai": "0 : 1 1/2"
+    },
+    {
+      "liga": "UEFA CHAMPIONS LEAGUE",
+      "waktu": "18/03 03:00 WIB",
+      "pertandingan": "Chelsea vs Paris Saint Germain",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "UEFA CHAMPIONS LEAGUE",
+      "waktu": "18/03 03:00 WIB",
+      "pertandingan": "Manchester City vs Real Madrid",
+      "nilai": "0 : 1 1/4"
+    },
+    {
+      "liga": "ENGLISH CHAMPIONSHIP",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Watford vs Wrexham",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "AUSTRALIA A LEAGUE",
+      "waktu": "17/03 15:00 WIB",
+      "pertandingan": "Sydney FC vs Melbourne City FC",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "SWISS SUPER LEAGUE",
+      "waktu": "18/03 01:00 WIB",
+      "pertandingan": "St. Gallen vs Lugano",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "TURKIYE SUPER LEAGUE",
+      "waktu": "18/03 00:00 WIB",
+      "pertandingan": "Fenerbahce vs Gaziantep FK",
+      "nilai": "0 : 1 3/4"
+    },
+    {
+      "liga": "ITALY SERIE B",
+      "waktu": "18/03 01:00 WIB",
+      "pertandingan": "Palermo vs Juve Stabia",
+      "nilai": "0 : 3/4"
+    },
+    {
+      "liga": "ITALY SERIE B",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "Catanzaro vs Modena FC",
+      "nilai": "2018 0 : 0"
+    },
+    {
+      "liga": "ITALY SERIE B",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "Mantova vs Cesena FC",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "ITALY SERIE B",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "AC Reggiana 1919 vs Monza",
+      "nilai": "3/4 : 0"
+    },
+    {
+      "liga": "ITALY SERIE B",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "Spezia vs Empoli",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "ITALY SERIE B",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "Venezia vs Padova",
+      "nilai": "0 : 1 1/2"
+    },
+    {
+      "liga": "RUSSIA CUP",
+      "waktu": "17/03 23:30 WIB",
+      "pertandingan": "FC Krasnodar vs CSKA Moscow",
+      "nilai": "0 : 3/4"
+    },
+    {
+      "liga": "KOREA K-LEAGUE 1",
+      "waktu": "17/03 17:30 WIB",
+      "pertandingan": "Gimcheon Sangmu FC vs Gwangju FC",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "POLAND EKSTRAKLASA",
+      "waktu": "18/03 01:00 WIB",
+      "pertandingan": "Jagiellonia Bialystok vs GKS Katowice",
+      "nilai": "0 : 3/4"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "AFC Wimbledon vs Leyton Orient",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Blackpool vs Port Vale",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Bolton Wanderers vs Doncaster Rovers",
+      "nilai": "0 : 3/4"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Cardiff City vs Wycombe Wanderers",
+      "nilai": "0 : 3/4"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Huddersfield Town vs Lincoln City",
+      "nilai": "1/4 : 0"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Luton Town vs Exeter City",
+      "nilai": "0 : 3/4"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Bradford City vs Mansfield Town",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Burton Albion vs Reading",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Peterborough United vs Rotherham United",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Plymouth Argyle vs Stevenage FC",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Stockport County vs Northampton Town",
+      "nilai": "0 : 1 1/4"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 03:00 WIB",
+      "pertandingan": "Barnsley vs Wigan Athletic",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:30 WIB",
+      "pertandingan": "Newport County vs Bromley",
+      "nilai": "1/2 : 0"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Bristol Rovers vs Shrewsbury Town",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Cheltenham Town vs Crewe Alexandra",
+      "nilai": "1/4 : 0"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Chesterfield vs Oldham Athletic",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Gillingham vs Swindon Town",
+      "nilai": "1/4 : 0"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Tranmere Rovers vs Harrogate Town",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Walsall vs Cambridge United",
+      "nilai": "1/4 : 0"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Accrington Stanley vs Notts County",
+      "nilai": "1/2 : 0"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Crawley Town vs Barnet",
+      "nilai": "1/2 : 0"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Grimsby Town vs Fleetwood Town",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Salford City vs Barrow",
+      "nilai": "0 : 1"
+    },
+    {
+      "liga": "NETHERLANDS EERSTE DIVISIE",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "Almere City vs RKC Waalwijk",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "NETHERLANDS EERSTE DIVISIE",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "Dordrecht vs TOP Oss",
+      "nilai": "0 : 1"
+    },
+    {
+      "liga": "NETHERLANDS EERSTE DIVISIE",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "ADO Den Haag vs Jong FC Utrecht",
+      "nilai": "0 : 1 3/4"
+    },
+    {
+      "liga": "NETHERLANDS EERSTE DIVISIE",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "VVV-Venlo vs Jong Ajax",
+      "nilai": "0 : 3/4"
+    },
+    {
+      "liga": "BULGARIA FIRST PROFESSIONAL FOOTBALL LEAGUE",
+      "waktu": "17/03 23:00 WIB",
+      "pertandingan": "Lokomotiv Sofia vs PFC Septemvri Sofia",
+      "nilai": "0 : 3/4"
+    },
+    {
+      "liga": "FRANCE NATIONAL",
+      "waktu": "18/03 01:30 WIB",
+      "pertandingan": "Stade Briochin vs Chateauroux",
+      "nilai": "0 : 0"
+    },
+    {
+      "liga": "SLOVAKIA CUP",
+      "waktu": "18/03 00:00 WIB",
+      "pertandingan": "Tatran Presov vs FC Kosice",
+      "nilai": "1/4 : 0"
+    },
+    {
+      "liga": "UKRAINE CUP",
+      "waktu": "17/03 17:00 WIB",
+      "pertandingan": "FC Chernihiv vs Phoenix-Mariupol",
+      "nilai": "0 : 0"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Brackley Town vs Solihull Moors",
+      "nilai": "0 : 0"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Gateshead vs Wealdstone",
+      "nilai": "0 : 0"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Southend United vs Rochdale",
+      "nilai": "0 : 0"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Truro City vs Scunthorpe United",
+      "nilai": "1/2 : 0"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Woking vs Yeovil Town",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE NORTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "AFC Telford United vs Macclesfield FC",
+      "nilai": "0 : 0"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE NORTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Chorley vs Kidderminster Harriers",
+      "nilai": "1/4 : 0"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE NORTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Darlington vs Radcliffe",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE NORTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Hereford vs AFC Fylde",
+      "nilai": "3/4 : 0"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE NORTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Kings Lynn Town vs South Shields",
+      "nilai": "3/4 : 0"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE NORTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Peterborough Sports vs Marine",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE NORTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Southport vs Alfreton Town",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE NORTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Spennymoor Town vs Curzon Ashton",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE SOUTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Chesham United vs AFC Totton",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE SOUTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Enfield Town vs Dorking Wanderers",
+      "nilai": "1/2 : 0"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE SOUTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Farnborough vs Dagenham & Redbridge",
+      "nilai": "1/4 : 0"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE SOUTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Horsham FC vs Bath City",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE SOUTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Maidenhead United vs Ebbsfleet United",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE SOUTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Weston Super Mare vs Tonbridge Angels",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE CUP",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "Boreham Wood vs West Ham United U21",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "SCOTLAND LEAGUE 1",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Inverness CT FC vs Peterhead",
+      "nilai": "0 : 1 1/2"
+    },
+    {
+      "liga": "SCOTLAND LEAGUE 2",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "The Spartans vs Forfar Athletic",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "SOUTH AFRICA PREMIERSHIP",
+      "waktu": "18/03 00:30 WIB",
+      "pertandingan": "Mamelodi Sundowns vs Marumo Gallants FC",
+      "nilai": "0 : 1 1/2"
+    },
+    {
+      "liga": "PORTUGAL LIGA REVELACAO U23 PLAYOFF",
+      "waktu": "17/03 18:00 WIB",
+      "pertandingan": "SC Uniao Torreense U23 vs Santa Clara U23",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "PORTUGAL LIGA REVELACAO U23 PLAYOFF",
+      "waktu": "17/03 22:00 WIB",
+      "pertandingan": "Sporting Braga U23 vs Leixoes U23",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "AFC WOMEN ASIAN CUP 2026",
+      "waktu": "17/03 17:00 WIB",
+      "pertandingan": "Australia [w] vs China [w]",
+      "nilai": "0 : 3/4"
+    },
+    {
+      "liga": "ARGENTINA LIGA PROFESIONAL",
+      "waktu": "18/03 05:00 WIB",
+      "pertandingan": "Lanus vs Newells Old Boys",
+      "nilai": "0 : 3/4"
+    },
+    {
+      "liga": "ARGENTINA LIGA PROFESIONAL",
+      "waktu": "18/03 07:15 WIB",
+      "pertandingan": "Central Cordoba Santiago del Estero vs Deportivo Riestra",
+      "nilai": "0 : 0"
+    },
+    {
+      "liga": "ARGENTINA LIGA PROFESIONAL",
+      "waktu": "18/03 07:15 WIB",
+      "pertandingan": "Gimnasia Mendoza vs Estudiantes La Plata",
+      "nilai": "1/4 : 0"
+    },
+    {
+      "liga": "CONCACAF CHAMPIONS CUP",
+      "waktu": "18/03 08:00 WIB",
+      "pertandingan": "LD Alajuelense vs Los Angeles FC",
+      "nilai": "3/4 : 0"
+    },
+    {
+      "liga": "CONCACAF CHAMPIONS CUP",
+      "waktu": "18/03 10:00 WIB",
+      "pertandingan": "Cruz Azul vs Monterrey",
+      "nilai": "0 : 3/4"
+    },
+    {
+      "liga": "COLOMBIA PRIMERA A",
+      "waktu": "18/03 04:10 WIB",
+      "pertandingan": "Llaneros Villavicencio vs Cucuta Deportivo",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "COLOMBIA PRIMERA A",
+      "waktu": "18/03 06:20 WIB",
+      "pertandingan": "Atletico Bucaramanga vs Once Caldas",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "COLOMBIA PRIMERA A",
+      "waktu": "18/03 08:30 WIB",
+      "pertandingan": "Millonarios Bogota vs Atletico Nacional Medellin",
+      "nilai": "0 : 0"
+    },
+    {
+      "liga": "ECUADOR LIGA PRO SERIE A",
+      "waktu": "18/03 04:30 WIB",
+      "pertandingan": "CD Universidad Catolica Quito vs Deportivo Cuenca",
+      "nilai": "0 : 3/4"
+    },
+    {
+      "liga": "ECUADOR LIGA PRO SERIE A",
+      "waktu": "18/03 07:00 WIB",
+      "pertandingan": "Leones Atuntaqui vs LDU Quito",
+      "nilai": "1/2 : 0"
+    },
+    {
+      "liga": "PARAGUAY PRIMERA DIVISION",
+      "waktu": "18/03 04:30 WIB",
+      "pertandingan": "Sportivo San Lorenzo vs Sportivo 2 de Mayo",
+      "nilai": "1/4 : 0"
+    },
+    {
+      "liga": "PARAGUAY PRIMERA DIVISION",
+      "waktu": "18/03 06:30 WIB",
+      "pertandingan": "Olimpia Asuncion vs Sportivo Luqueno",
+      "nilai": "0 : 1/2"
+    },
+    {
+      "liga": "MEXICO LEAGUE U21",
+      "waktu": "17/03 22:00 WIB",
+      "pertandingan": "Puebla FC U21 vs Necaxa U21",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "URUGUAY SEGUNDA DIVISION",
+      "waktu": "18/03 04:00 WIB",
+      "pertandingan": "Tacuarembo vs La Luz Montevideo",
+      "nilai": "0 : 0"
+    },
+    {
+      "liga": "VENEZUELA PRIMERA DIVISION",
+      "waktu": "18/03 04:30 WIB",
+      "pertandingan": "Anzoategui FC vs Deportivo La Guaira",
+      "nilai": "1/2 : 0"
+    },
+    {
+      "liga": "VENEZUELA PRIMERA DIVISION",
+      "waktu": "18/03 05:30 WIB",
+      "pertandingan": "Academia Puerto Cabello vs Universidad Central Venezuela FC",
+      "nilai": "0 : 1/4"
+    },
+    {
+      "liga": "VENEZUELA PRIMERA DIVISION",
+      "waktu": "18/03 06:30 WIB",
+      "pertandingan": "Caracas FC vs Trujillanos FC",
+      "nilai": "0 : 3/4"
+    }
+  ],
+  "prediksi": [
+    {
+      "liga": "UEFA CHAMPIONS LEAGUE",
+      "waktu": "18/03 00:45 WIB",
+      "pertandingan": "Sporting Lisbon vs Bodo Glimt",
+      "nilai": "2 : 0"
+    },
+    {
+      "liga": "UEFA CHAMPIONS LEAGUE",
+      "waktu": "18/03 03:00 WIB",
+      "pertandingan": "Arsenal vs Bayer Leverkusen",
+      "nilai": "3 : 1"
+    },
+    {
+      "liga": "UEFA CHAMPIONS LEAGUE",
+      "waktu": "18/03 03:00 WIB",
+      "pertandingan": "Chelsea vs Paris Saint Germain",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "UEFA CHAMPIONS LEAGUE",
+      "waktu": "18/03 03:00 WIB",
+      "pertandingan": "Manchester City vs Real Madrid",
+      "nilai": "3 : 1"
+    },
+    {
+      "liga": "ENGLISH CHAMPIONSHIP",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Watford vs Wrexham",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "AUSTRALIA A LEAGUE",
+      "waktu": "17/03 15:00 WIB",
+      "pertandingan": "Sydney FC vs Melbourne City FC",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "SWISS SUPER LEAGUE",
+      "waktu": "18/03 01:00 WIB",
+      "pertandingan": "St. Gallen vs Lugano",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "TURKIYE SUPER LEAGUE",
+      "waktu": "18/03 00:00 WIB",
+      "pertandingan": "Fenerbahce vs Gaziantep FK",
+      "nilai": "3 : 0"
+    },
+    {
+      "liga": "ITALY SERIE B",
+      "waktu": "18/03 01:00 WIB",
+      "pertandingan": "Palermo vs Juve Stabia",
+      "nilai": "2 : 0"
+    },
+    {
+      "liga": "ITALY SERIE B",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "Catanzaro vs Modena FC",
+      "nilai": "2018 1 : 1"
+    },
+    {
+      "liga": "ITALY SERIE B",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "Mantova vs Cesena FC",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ITALY SERIE B",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "AC Reggiana 1919 vs Monza",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "ITALY SERIE B",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "Spezia vs Empoli",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ITALY SERIE B",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "Venezia vs Padova",
+      "nilai": "3 : 0"
+    },
+    {
+      "liga": "RUSSIA CUP",
+      "waktu": "17/03 23:30 WIB",
+      "pertandingan": "FC Krasnodar vs CSKA Moscow",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "KOREA K-LEAGUE 1",
+      "waktu": "17/03 17:30 WIB",
+      "pertandingan": "Gimcheon Sangmu FC vs Gwangju FC",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "POLAND EKSTRAKLASA",
+      "waktu": "18/03 01:00 WIB",
+      "pertandingan": "Jagiellonia Bialystok vs GKS Katowice",
+      "nilai": "2 : 0"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "AFC Wimbledon vs Leyton Orient",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Blackpool vs Port Vale",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Bolton Wanderers vs Doncaster Rovers",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Cardiff City vs Wycombe Wanderers",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Huddersfield Town vs Lincoln City",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Luton Town vs Exeter City",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Bradford City vs Mansfield Town",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Burton Albion vs Reading",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Peterborough United vs Rotherham United",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Plymouth Argyle vs Stevenage FC",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Stockport County vs Northampton Town",
+      "nilai": "3 : 1"
+    },
+    {
+      "liga": "ENGLISH LEAGUE ONE",
+      "waktu": "18/03 03:00 WIB",
+      "pertandingan": "Barnsley vs Wigan Athletic",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:30 WIB",
+      "pertandingan": "Newport County vs Bromley",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Bristol Rovers vs Shrewsbury Town",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Cheltenham Town vs Crewe Alexandra",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Chesterfield vs Oldham Athletic",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Gillingham vs Swindon Town",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Tranmere Rovers vs Harrogate Town",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Walsall vs Cambridge United",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Accrington Stanley vs Notts County",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Crawley Town vs Barnet",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Grimsby Town vs Fleetwood Town",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ENGLISH LEAGUE TWO",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Salford City vs Barrow",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "NETHERLANDS EERSTE DIVISIE",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "Almere City vs RKC Waalwijk",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "NETHERLANDS EERSTE DIVISIE",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "Dordrecht vs TOP Oss",
+      "nilai": "3 : 1"
+    },
+    {
+      "liga": "NETHERLANDS EERSTE DIVISIE",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "ADO Den Haag vs Jong FC Utrecht",
+      "nilai": "3 : 0"
+    },
+    {
+      "liga": "NETHERLANDS EERSTE DIVISIE",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "VVV-Venlo vs Jong Ajax",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "BULGARIA FIRST PROFESSIONAL FOOTBALL LEAGUE",
+      "waktu": "17/03 23:00 WIB",
+      "pertandingan": "Lokomotiv Sofia vs PFC Septemvri Sofia",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "FRANCE NATIONAL",
+      "waktu": "18/03 01:30 WIB",
+      "pertandingan": "Stade Briochin vs Chateauroux",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "SLOVAKIA CUP",
+      "waktu": "18/03 00:00 WIB",
+      "pertandingan": "Tatran Presov vs FC Kosice",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "UKRAINE CUP",
+      "waktu": "17/03 17:00 WIB",
+      "pertandingan": "FC Chernihiv vs Phoenix-Mariupol",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Brackley Town vs Solihull Moors",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Gateshead vs Wealdstone",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Southend United vs Rochdale",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Truro City vs Scunthorpe United",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Woking vs Yeovil Town",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE NORTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "AFC Telford United vs Macclesfield FC",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE NORTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Chorley vs Kidderminster Harriers",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE NORTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Darlington vs Radcliffe",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE NORTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Hereford vs AFC Fylde",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE NORTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Kings Lynn Town vs South Shields",
+      "nilai": "2 : 0"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE NORTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Peterborough Sports vs Marine",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE NORTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Southport vs Alfreton Town",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE NORTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Spennymoor Town vs Curzon Ashton",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE SOUTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Chesham United vs AFC Totton",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE SOUTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Enfield Town vs Dorking Wanderers",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE SOUTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Farnborough vs Dagenham & Redbridge",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE SOUTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Horsham FC vs Bath City",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE SOUTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Maidenhead United vs Ebbsfleet United",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE SOUTH",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Weston Super Mare vs Tonbridge Angels",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "ENGLISH NATIONAL LEAGUE CUP",
+      "waktu": "18/03 02:00 WIB",
+      "pertandingan": "Boreham Wood vs West Ham United U21",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "SCOTLAND LEAGUE 1",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "Inverness CT FC vs Peterhead",
+      "nilai": "0 : 3"
+    },
+    {
+      "liga": "SCOTLAND LEAGUE 2",
+      "waktu": "18/03 02:45 WIB",
+      "pertandingan": "The Spartans vs Forfar Athletic",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "SOUTH AFRICA PREMIERSHIP",
+      "waktu": "18/03 00:30 WIB",
+      "pertandingan": "Mamelodi Sundowns vs Marumo Gallants FC",
+      "nilai": "3 : 0"
+    },
+    {
+      "liga": "PORTUGAL LIGA REVELACAO U23 PLAYOFF",
+      "waktu": "17/03 18:00 WIB",
+      "pertandingan": "SC Uniao Torreense U23 vs Santa Clara U23",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "PORTUGAL LIGA REVELACAO U23 PLAYOFF",
+      "waktu": "17/03 22:00 WIB",
+      "pertandingan": "Sporting Braga U23 vs Leixoes U23",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "AFC WOMEN ASIAN CUP 2026",
+      "waktu": "17/03 17:00 WIB",
+      "pertandingan": "Australia [w] vs China [w]",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "ARGENTINA LIGA PROFESIONAL",
+      "waktu": "18/03 05:00 WIB",
+      "pertandingan": "Lanus vs Newells Old Boys",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "ARGENTINA LIGA PROFESIONAL",
+      "waktu": "18/03 07:15 WIB",
+      "pertandingan": "Central Cordoba Santiago del Estero vs Deportivo Riestra",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "ARGENTINA LIGA PROFESIONAL",
+      "waktu": "18/03 07:15 WIB",
+      "pertandingan": "Gimnasia Mendoza vs Estudiantes La Plata",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "CONCACAF CHAMPIONS CUP",
+      "waktu": "18/03 08:00 WIB",
+      "pertandingan": "LD Alajuelense vs Los Angeles FC",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "CONCACAF CHAMPIONS CUP",
+      "waktu": "18/03 10:00 WIB",
+      "pertandingan": "Cruz Azul vs Monterrey",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "COLOMBIA PRIMERA A",
+      "waktu": "18/03 04:10 WIB",
+      "pertandingan": "Llaneros Villavicencio vs Cucuta Deportivo",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "COLOMBIA PRIMERA A",
+      "waktu": "18/03 06:20 WIB",
+      "pertandingan": "Atletico Bucaramanga vs Once Caldas",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "COLOMBIA PRIMERA A",
+      "waktu": "18/03 08:30 WIB",
+      "pertandingan": "Millonarios Bogota vs Atletico Nacional Medellin",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "ECUADOR LIGA PRO SERIE A",
+      "waktu": "18/03 04:30 WIB",
+      "pertandingan": "CD Universidad Catolica Quito vs Deportivo Cuenca",
+      "nilai": "2 : 0"
+    },
+    {
+      "liga": "ECUADOR LIGA PRO SERIE A",
+      "waktu": "18/03 07:00 WIB",
+      "pertandingan": "Leones Atuntaqui vs LDU Quito",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "PARAGUAY PRIMERA DIVISION",
+      "waktu": "18/03 04:30 WIB",
+      "pertandingan": "Sportivo San Lorenzo vs Sportivo 2 de Mayo",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "PARAGUAY PRIMERA DIVISION",
+      "waktu": "18/03 06:30 WIB",
+      "pertandingan": "Olimpia Asuncion vs Sportivo Luqueno",
+      "nilai": "2 : 1"
+    },
+    {
+      "liga": "MEXICO LEAGUE U21",
+      "waktu": "17/03 22:00 WIB",
+      "pertandingan": "Puebla FC U21 vs Necaxa U21",
+      "nilai": "1 : 2"
+    },
+    {
+      "liga": "URUGUAY SEGUNDA DIVISION",
+      "waktu": "18/03 04:00 WIB",
+      "pertandingan": "Tacuarembo vs La Luz Montevideo",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "VENEZUELA PRIMERA DIVISION",
+      "waktu": "18/03 04:30 WIB",
+      "pertandingan": "Anzoategui FC vs Deportivo La Guaira",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "VENEZUELA PRIMERA DIVISION",
+      "waktu": "18/03 05:30 WIB",
+      "pertandingan": "Academia Puerto Cabello vs Universidad Central Venezuela FC",
+      "nilai": "1 : 1"
+    },
+    {
+      "liga": "VENEZUELA PRIMERA DIVISION",
+      "waktu": "18/03 06:30 WIB",
+      "pertandingan": "Caracas FC vs Trujillanos FC",
+      "nilai": "2 : 0"
+    }
+  ]
+}
